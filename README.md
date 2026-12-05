@@ -121,7 +121,6 @@ FertiMetricaReact/
 │   │   ├── fertilizantes.js
 │   │   └── formatacao.js
 │   ├── App.jsx
-│   ├── App.css
 │   ├── index.css
 │   └── main.jsx
 ├── index.html
